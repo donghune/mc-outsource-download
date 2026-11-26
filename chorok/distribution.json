@@ -108,9 +108,9 @@
           "name": "Chorok Zombie",
           "type": "FabricMod",
           "artifact": {
-            "size": 10624233,
-            "MD5": "cfc900f6141d6ec7bf8b6532ab908363",
-            "url": "https://raw.githubusercontent.com/donghune/mc-outsource-download/main/chorok/files/mods/chorok_zombie-0.1.0-SNAPSHOT-cfc900f6.jar"
+            "size": 10625260,
+            "MD5": "e9ab1b9015d27aedbb2a2c53647aad13",
+            "url": "https://raw.githubusercontent.com/donghune/mc-outsource-download/main/chorok/files/mods/chorok_zombie-0.1.0-SNAPSHOT-e9ab1b90.jar"
           }
         },
         {
@@ -228,9 +228,9 @@
           "name": "Cursed Fog (초록 손전등 추가, CC BY 4.0 LoLip_p)",
           "type": "File",
           "artifact": {
-            "size": 70182,
-            "MD5": "22ffa8ace7e86779c4febb19ba894ac8",
-            "url": "https://raw.githubusercontent.com/donghune/mc-outsource-download/main/chorok/files/Cursed%20Fog%20-%20V1.0.10%20(chorok)-22ffa8ac.zip",
+            "size": 72489,
+            "MD5": "14f72805ca832093d8763ebcff777b93",
+            "url": "https://raw.githubusercontent.com/donghune/mc-outsource-download/main/chorok/files/Cursed%20Fog%20-%20V1.0.10%20(chorok)-14f72805.zip",
             "path": "shaderpacks/Cursed Fog - V1.0.10 (chorok).zip"
           }
         },
